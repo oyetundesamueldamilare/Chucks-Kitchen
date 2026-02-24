@@ -1,0 +1,81 @@
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\appsettings.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.staticwebassets.endpoints.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.exe
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.deps.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.runtimeconfig.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.pdb
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.csproj.AssemblyReference.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.AssemblyInfo.cs
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\scopedcss\bundle\Chucks Kitchen.styles.css
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks K.5815B33F.Up2Date
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\refint\Chucks Kitchen.dll
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.pdb
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.genruntimeconfig.cache
+C:\Users\dell\Desktop\#\Chucks Kitchen\obj\Debug\net10.0\ref\Chucks Kitchen.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\appsettings.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.staticwebassets.endpoints.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.exe
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.deps.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.runtimeconfig.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Chucks Kitchen.pdb
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.csproj.AssemblyReference.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.AssemblyInfo.cs
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.sourcelink.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\scopedcss\bundle\Chucks Kitchen.styles.css
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks K.5815B33F.Up2Date
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\refint\Chucks Kitchen.dll
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.pdb
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\Chucks Kitchen.genruntimeconfig.cache
+C:\Users\dell\Desktop\IT\C#\Chucks Kitchen\obj\Debug\net10.0\ref\Chucks Kitchen.dll
